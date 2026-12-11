@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>things you’d see pitched on Shark Tank — Abby Dulski</title>
+<script>
+  (function () {
+    var stored = localStorage.getItem('theme');
+    var theme = stored === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', theme);
+    document.addEventListener('DOMContentLoaded', function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      var setIcon = function (t) { btn.textContent = t === 'dark' ? '☀' : '☾'; };
+      setIcon(document.documentElement.getAttribute('data-theme'));
+      btn.addEventListener('click', function () {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+        setIcon(next);
+      });
+    });
+  })();
+</script>
+<link rel="icon" type="image/svg+xml" href="../logos+icons/abbylogo.svg">
+<link rel="stylesheet" href="../style.css?v=10">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <a class="name" href="/"><img class="site-logo" src="../logos+icons/abbylogo.svg" alt=""> abby dulski</a>
+    <nav class="masthead-nav">
+      <a href="/writing" class="active">life</a>
+      <a href="/projects">projects</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme"></button>
+    </nav>
+  </header>
+
+  <article class="post">
+    <a class="post-back" href="/writing">&larr; life</a>
+    <h1>things you’d see pitched on Shark Tank</h1>
+    <p class="dek">a running list of things I can picture someone demoing in front of the Sharks.</p>
+
+    <div class="post-body">
+      <p>I love a pitch where you can see the whole thing coming. First the founder shows you a tiny everyday annoyance. Then they pull out a product that makes you wonder why you’ve been putting up with it.</p>
+
+      <!-- Add products or ideas with what they do and what the on-air demo would look like. -->
+    </div>
+  </article>
+
+  <footer class="site-footer">
+    <p>abbydulski.me</p>
+  </footer>
+
+</div>
+</body>
+</html>
